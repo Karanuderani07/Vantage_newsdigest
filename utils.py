@@ -25,7 +25,7 @@ def llm(
     user: str,
     json_mode: bool = False,
     max_tokens: int = 1500,
-    model: str = "llama-3.3-70b-versatile",
+    model: str = "openai/gpt-oss-120b",
 ) -> str:
     """
     Call the Groq LLM. Retries once on transient failure.
